@@ -1,0 +1,122 @@
+.facilities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.facility-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.facility-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.facility-icon--purple {
+    background: rgba(124, 58, 237, 0.15);
+    color: var(--purple-light);
+}
+
+.facility-icon--pink {
+    background: rgba(236, 72, 153, 0.12);
+    color: var(--pink-light);
+}
+
+.facility-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: white;
+}
+
+.facility-desc {
+    color: var(--gray-400);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.facility-features {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.facility-features li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.825rem;
+    color: var(--gray-300);
+}
+
+.facility-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    flex-shrink: 0;
+}
+
+.facility-card--pink .facility-dot {
+    background: linear-gradient(135deg, #ec4899, #be185d);
+}
+
+.amenities-bar {
+    padding: 60px 0;
+    background: rgba(124, 58, 237, 0.04);
+    border-top: 1px solid rgba(124, 58, 237, 0.1);
+}
+
+.amenities-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+.amenity-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(124, 58, 237, 0.2);
+    border-radius: 50px;
+    padding: 12px 24px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--gray-300);
+    transition: var(--transition);
+}
+
+.amenity-item:hover {
+    background: rgba(124, 58, 237, 0.1);
+    border-color: var(--purple-primary);
+    color: white;
+}
+
+.amenity-icon {
+    color: var(--purple-light);
+    font-size: 1.1rem;
+}
+
+@media (max-width: 1024px) {
+    .facilities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .facilities-grid {
+        grid-template-columns: 1fr;
+    }
+}

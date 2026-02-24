@@ -1,0 +1,130 @@
+.programs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.program-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.program-emoji {
+    font-size: 2.2rem;
+}
+
+.program-badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 4px 10px;
+    border-radius: 50px;
+}
+
+.program-badge--purple {
+    background: rgba(124, 58, 237, 0.15);
+    color: var(--purple-light);
+    border: 1px solid rgba(124, 58, 237, 0.3);
+}
+
+.program-badge--pink {
+    background: rgba(236, 72, 153, 0.12);
+    color: var(--pink-light);
+    border: 1px solid rgba(236, 72, 153, 0.25);
+}
+
+.program-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: white;
+}
+
+.program-meta {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.program-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.8rem;
+    color: var(--purple-light);
+    font-weight: 600;
+}
+
+.program-desc {
+    color: var(--gray-400);
+    font-size: 0.875rem;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.program-expand-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 14px;
+    background: rgba(124, 58, 237, 0.08);
+    border: 1px solid rgba(124, 58, 237, 0.2);
+    border-radius: 10px;
+    color: var(--purple-light);
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.program-expand-btn:hover {
+    background: rgba(124, 58, 237, 0.15);
+}
+
+.program-expand-btn svg {
+    transition: transform 0.3s;
+}
+
+.program-expand-btn svg.rotate {
+    transform: rotate(180deg);
+}
+
+.program-benefits {
+    overflow: hidden;
+    margin-top: 16px;
+}
+
+.program-benefits ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.program-benefits li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--gray-300);
+}
+
+.benefit-check {
+    color: var(--purple-light);
+    flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+    .programs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .programs-grid {
+        grid-template-columns: 1fr;
+    }
+}
